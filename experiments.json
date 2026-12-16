@@ -1,0 +1,234 @@
+[
+  {
+    "id": 1,
+    "slug": "exp-1",
+    "title": "Experiment No. 1.1: Network Devices",
+    "file": "experiments/exp-1.pdf",
+    "pages": "3-5",
+    "page_count": 3
+  },
+  {
+    "id": 2,
+    "slug": "exp-2",
+    "title": "Experiment No 1. 2: Implementing Different Network Topologies",
+    "file": "experiments/exp-2.pdf",
+    "pages": "5-7",
+    "page_count": 3
+  },
+  {
+    "id": 3,
+    "slug": "exp-3",
+    "title": "Experiment No 2.1: Implementation of LAN (Local Area Network) and MAN (Metropolitan Area Network)",
+    "file": "experiments/exp-3.pdf",
+    "pages": "7-10",
+    "page_count": 4
+  },
+  {
+    "id": 4,
+    "slug": "exp-4",
+    "title": "Experiment No 2.2: Implementation of Wide Area Network (WAN)",
+    "file": "experiments/exp-4.pdf",
+    "pages": "10-13",
+    "page_count": 4
+  },
+  {
+    "id": 5,
+    "slug": "exp-5",
+    "title": "Experiment No. 3.1 : VLAN Configuration and Port Assignment",
+    "file": "experiments/exp-5.pdf",
+    "pages": "13-16",
+    "page_count": 4
+  },
+  {
+    "id": 6,
+    "slug": "exp-6",
+    "title": "Experiment No. 3.2: VTP Configuration and VLAN Management",
+    "file": "experiments/exp-6.pdf",
+    "pages": "16-18",
+    "page_count": 3
+  },
+  {
+    "id": 7,
+    "slug": "exp-7",
+    "title": "Experiment No. 3.2: Inter-VLAN Routing Configuration and Testing",
+    "file": "experiments/exp-7.pdf",
+    "pages": "18-20",
+    "page_count": 3
+  },
+  {
+    "id": 8,
+    "slug": "exp-8",
+    "title": "Experiment No. 4.1: Static IP Address Configuration on Multiple LANs",
+    "file": "experiments/exp-8.pdf",
+    "pages": "20-22",
+    "page_count": 3
+  },
+  {
+    "id": 9,
+    "slug": "exp-9",
+    "title": "Experiment No. 4.2: Interconnection of Multiple LANs using Routers",
+    "file": "experiments/exp-9.pdf",
+    "pages": "22-25",
+    "page_count": 4
+  },
+  {
+    "id": 10,
+    "slug": "exp-10",
+    "title": "Experiment No. 4.3 : Data Transmission and Connectivity Verification across Multiple LANs",
+    "file": "experiments/exp-10.pdf",
+    "pages": "25-27",
+    "page_count": 3
+  },
+  {
+    "id": 11,
+    "slug": "exp-11",
+    "title": "Experiment No 5.1: Implementation of Distance and link state Routing-RIP",
+    "file": "experiments/exp-11.pdf",
+    "pages": "27-30",
+    "page_count": 4
+  },
+  {
+    "id": 12,
+    "slug": "exp-12",
+    "title": "Experiment No. 5.2: Network Topology Design and IP Address Assignment for RIP Network",
+    "file": "experiments/exp-12.pdf",
+    "pages": "30-32",
+    "page_count": 3
+  },
+  {
+    "id": 13,
+    "slug": "exp-13",
+    "title": "Experiment No. 6.1: RIP Configuration on Routers (RIPv1/RIPv2)",
+    "file": "experiments/exp-13.pdf",
+    "pages": "32-35",
+    "page_count": 4
+  },
+  {
+    "id": 14,
+    "slug": "exp-14",
+    "title": "Experiment No. 6.2: Route Verification, Convergence Analysis and Troubleshooting",
+    "file": "experiments/exp-14.pdf",
+    "pages": "35-37",
+    "page_count": 3
+  },
+  {
+    "id": 15,
+    "slug": "exp-15",
+    "title": "Experiment No 7.1: Implementation of Distance and link State Routing- EIGRP",
+    "file": "experiments/exp-15.pdf",
+    "pages": "37-40",
+    "page_count": 4
+  },
+  {
+    "id": 16,
+    "slug": "exp-16",
+    "title": "Experiment No 8.1: Implementation of OSPF Protocol",
+    "file": "experiments/exp-16.pdf",
+    "pages": "40-43",
+    "page_count": 4
+  },
+  {
+    "id": 17,
+    "slug": "exp-17",
+    "title": "Experiment No 8.2: Implementation of OSPF using 2 Routers, 2 Switches, and 4 PCs",
+    "file": "experiments/exp-17.pdf",
+    "pages": "43-47",
+    "page_count": 5
+  },
+  {
+    "id": 18,
+    "slug": "exp-18",
+    "title": "Experiment No 9: Implementation of DHCP Protocol",
+    "file": "experiments/exp-18.pdf",
+    "pages": "47-50",
+    "page_count": 4
+  },
+  {
+    "id": 19,
+    "slug": "exp-19",
+    "title": "Experiment No 10: Configuration of Access Control Lists (ACLs) in Router and Basic Switch",
+    "file": "experiments/exp-19.pdf",
+    "pages": "50-53",
+    "page_count": 4
+  },
+  {
+    "id": 20,
+    "slug": "exp-20",
+    "title": "Experiment No 11: Implementation of Telnet",
+    "file": "experiments/exp-20.pdf",
+    "pages": "53-56",
+    "page_count": 4
+  },
+  {
+    "id": 21,
+    "slug": "exp-21",
+    "title": "Experiment No 12.1: Socket Programming – Client-Server Communication using TCP",
+    "file": "experiments/exp-21.pdf",
+    "pages": "56-60",
+    "page_count": 5
+  },
+  {
+    "id": 22,
+    "slug": "exp-22",
+    "title": "Experiment No 12.2: Socket Programming -UDP Echo Client and UDP Echo Server",
+    "file": "experiments/exp-22.pdf",
+    "pages": "60-63",
+    "page_count": 4
+  },
+  {
+    "id": 23,
+    "slug": "exp-23",
+    "title": "Experiment No 13: Implementation of TCP and UDP Protocols using Cisco Packet Tracer",
+    "file": "experiments/exp-23.pdf",
+    "pages": "63-67",
+    "page_count": 5
+  },
+  {
+    "id": 24,
+    "slug": "exp-24",
+    "title": "Experiment No. 14.1 Introduction to Wireless Ad Hoc Networks and Network Design in Cisco",
+    "file": "experiments/exp-24.pdf",
+    "pages": "67-70",
+    "page_count": 4
+  },
+  {
+    "id": 25,
+    "slug": "exp-25",
+    "title": "Experiment No. 14.2: Configuration of Wireless Devices and Establishment of Ad Hoc",
+    "file": "experiments/exp-25.pdf",
+    "pages": "70-72",
+    "page_count": 3
+  },
+  {
+    "id": 26,
+    "slug": "exp-26",
+    "title": "Experiment No. 14.3: Wireless Infrastructure Network Setup",
+    "file": "experiments/exp-26.pdf",
+    "pages": "72-74",
+    "page_count": 3
+  },
+  {
+    "id": 27,
+    "slug": "exp-27",
+    "title": "Experiment No. 15.1: Setup of Wireless Infrastructure Network Using a Wireless Router",
+    "file": "experiments/exp-27.pdf",
+    "pages": "74-76",
+    "page_count": 3
+  },
+  {
+    "id": 28,
+    "slug": "exp-28",
+    "title": "Experiment No. 15.2: Configuration of SSID, Channel and WPA Security in Wireless Router",
+    "file": "experiments/exp-28.pdf",
+    "pages": "76-78",
+    "page_count": 3
+  },
+  {
+    "id": 29,
+    "slug": "exp-29",
+    "title": "Experiment No. 15.3: Testing Connectivity and Troubleshooting Wireless Infrastructure Network",
+    "file": "experiments/exp-29.pdf",
+    "pages": "78-81",
+    "page_count": 4
+  }
+]
