@@ -1,72 +1,628 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Lab Exam — laboratory manuals and individual experiment downloads.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Lab Exam - Laboratory manuals and experiment downloads.">
 <title>Lab Exam | Laboratory Manuals</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
 <style>
-:root{--bg:#080d19;--panel:#111a2d;--line:#253450;--text:#edf3ff;--muted:#9aaaca;--blue:#6ea8ff;--cyan:#72e0df}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#1a3158 0,transparent 55%),var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;min-height:100vh}
-.wrap{width:min(1050px,calc(100% - 36px));margin:auto;padding:46px 0 70px}header{text-align:center;margin-bottom:34px}
-.logo{width:66px;height:66px;border:1px solid #38517b;background:#142541;border-radius:20px;display:grid;place-items:center;margin:0 auto 17px;font-size:30px;box-shadow:0 12px 40px #0005}
-h1{font:800 clamp(38px,7vw,58px) "Outfit",sans-serif;letter-spacing:1.5px;margin:0}.sub{color:var(--muted);margin:9px 0 0;font-size:14px}
-.eyebrow{color:var(--cyan);font-size:11px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;margin-bottom:10px}
-.labs{display:grid;gap:13px;margin:30px auto;max-width:820px}.lab-btn{width:100%;display:flex;align-items:center;gap:16px;text-align:left;padding:19px 20px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(120deg,#14213a,#101a2c);color:var(--text);cursor:pointer;transition:.2s}
-.lab-btn:hover{transform:translateY(-2px);border-color:#5b8dd5;background:linear-gradient(120deg,#1a2d4e,#14233d)}.lab-icon{width:47px;height:47px;border-radius:14px;background:#20395e;display:grid;place-items:center;font-size:22px;flex:none}
-.lab-copy{flex:1}.lab-copy strong{display:block;font-size:15px;line-height:1.4}.lab-copy small{display:block;color:var(--muted);margin-top:5px;font-size:12px}
-.arrow{color:#8caedc;font-size:22px}.tag{font-size:10px;color:#a7bad8;border:1px solid #334663;padding:5px 8px;border-radius:20px;white-space:nowrap}
-.section{max-width:900px;margin:34px auto 0;display:none}.section.active{display:block;animation:fade .25s ease}@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-.section-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:16px}h2{font:700 23px "Outfit",sans-serif;margin:0}
-.back{background:transparent;border:1px solid var(--line);color:#c7d7f2;padding:9px 13px;border-radius:10px;cursor:pointer}
-.manual{border:1px solid #39557b;background:linear-gradient(110deg,#172a49,#14223b);border-radius:17px;padding:18px;display:flex;align-items:center;gap:15px;margin-bottom:19px}
-.pdf-icon{font-size:28px;width:48px;height:48px;display:grid;place-items:center;border-radius:13px;background:#4b2632}.manual-info{flex:1}.manual-info strong{display:block}.manual-info small{color:var(--muted);display:block;margin-top:4px}
-a.download{display:inline-flex;text-decoration:none;background:#6ea8ff;color:#071326;font-weight:800;font-size:12px;padding:10px 14px;border-radius:10px;white-space:nowrap}
-.toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:18px 0}.search{flex:1;min-width:200px;background:#0e1728;border:1px solid var(--line);border-radius:11px;padding:12px 14px;color:var(--text);font:inherit;outline:none}
-.count{color:var(--muted);font-size:12px}.experiment-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.exp{border:1px solid var(--line);background:#101a2b;border-radius:13px;padding:14px;display:flex;align-items:center;gap:12px;min-width:0}
-.num{width:36px;height:36px;border-radius:10px;background:#1c3152;color:#a9ccff;display:grid;place-items:center;font-weight:800;font-size:12px;flex:none}
-.exp-info{min-width:0;flex:1}.exp-info strong{font-size:12px;line-height:1.45;display:block}.exp-info small{font-size:10px;color:var(--muted);display:block;margin-top:5px}
-.exp a{font-size:11px;font-weight:700;color:#9fc5ff;text-decoration:none;border:1px solid #38547c;border-radius:9px;padding:8px 9px;white-space:nowrap}
-.empty{display:none;color:var(--muted);padding:20px;text-align:center}footer{text-align:center;color:#687b9d;font-size:11px;margin-top:48px}
-@media(max-width:650px){.wrap{padding-top:30px}.experiment-list{grid-template-columns:1fr}.manual{align-items:flex-start;flex-wrap:wrap}.manual-info{min-width:calc(100% - 70px)}.manual a{margin-left:63px}.tag{display:none}.lab-copy strong{font-size:13px}}
-</style></head><body><main class="wrap">
-<header><div class="logo">🎓</div><div class="eyebrow">Laboratory resources</div><h1>LAB EXAM</h1><p class="sub">Your lab manuals and experiment downloads in one place.</p></header>
+:root {
+  --bg:#080d19;
+  --panel:#111a2d;
+  --line:#253450;
+  --text:#edf3ff;
+  --muted:#9aaaca;
+  --blue:#6ea8ff;
+  --cyan:#72e0df;
+}
+
+* { box-sizing:border-box; }
+
+body {
+  margin:0;
+  background:radial-gradient(ellipse at 50% -20%,#1a3158 0,transparent 55%),var(--bg);
+  color:var(--text);
+  font-family:"DM Sans",sans-serif;
+  min-height:100vh;
+}
+
+.wrap {
+  width:min(1050px,calc(100% - 36px));
+  margin:auto;
+  padding:46px 0 70px;
+}
+
+header {
+  text-align:center;
+  margin-bottom:34px;
+}
+
+.logo {
+  width:66px;
+  height:66px;
+  border:1px solid #38517b;
+  background:#142541;
+  border-radius:20px;
+  display:grid;
+  place-items:center;
+  margin:0 auto 17px;
+  font-size:30px;
+  box-shadow:0 12px 40px #0005;
+}
+
+h1 {
+  font:800 clamp(38px,7vw,58px) "Outfit",sans-serif;
+  letter-spacing:1.5px;
+  margin:0;
+}
+
+.sub {
+  color:var(--muted);
+  margin:9px 0 0;
+  font-size:14px;
+}
+
+.eyebrow {
+  color:var(--cyan);
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:2.5px;
+  text-transform:uppercase;
+  margin-bottom:10px;
+}
+
+.labs {
+  display:grid;
+  gap:13px;
+  margin:30px auto;
+  max-width:820px;
+}
+
+.lab-btn {
+  width:100%;
+  display:flex;
+  align-items:center;
+  gap:16px;
+  text-align:left;
+  padding:19px 20px;
+  border:1px solid var(--line);
+  border-radius:17px;
+  background:linear-gradient(120deg,#14213a,#101a2c);
+  color:var(--text);
+  cursor:pointer;
+  transition:.2s;
+}
+
+.lab-btn:hover {
+  transform:translateY(-2px);
+  border-color:#5b8dd5;
+}
+
+.lab-icon {
+  width:47px;
+  height:47px;
+  border-radius:14px;
+  background:#20395e;
+  display:grid;
+  place-items:center;
+  font-size:22px;
+  flex:none;
+}
+
+.lab-copy { flex:1; }
+
+.lab-copy strong {
+  display:block;
+  font-size:15px;
+  line-height:1.4;
+}
+
+.lab-copy small {
+  display:block;
+  color:var(--muted);
+  margin-top:5px;
+  font-size:12px;
+}
+
+.arrow {
+  color:#8caedc;
+  font-size:22px;
+}
+
+.tag {
+  font-size:10px;
+  color:#a7bad8;
+  border:1px solid #334663;
+  padding:5px 8px;
+  border-radius:20px;
+  white-space:nowrap;
+}
+
+.section {
+  max-width:900px;
+  margin:34px auto 0;
+  display:none;
+}
+
+.section.active {
+  display:block;
+  animation:fade .25s ease;
+}
+
+@keyframes fade {
+  from { opacity:0; transform:translateY(6px); }
+  to { opacity:1; transform:none; }
+}
+
+.section-head {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+  flex-wrap:wrap;
+  margin-bottom:16px;
+}
+
+h2 {
+  font:700 23px "Outfit",sans-serif;
+  margin:0;
+}
+
+.back {
+  background:transparent;
+  border:1px solid var(--line);
+  color:#c7d7f2;
+  padding:9px 13px;
+  border-radius:10px;
+  cursor:pointer;
+}
+
+.manual {
+  border:1px solid #39557b;
+  background:linear-gradient(110deg,#172a49,#14223b);
+  border-radius:17px;
+  padding:18px;
+  display:flex;
+  align-items:center;
+  gap:15px;
+  margin-bottom:19px;
+}
+
+.pdf-icon {
+  font-size:28px;
+  width:48px;
+  height:48px;
+  display:grid;
+  place-items:center;
+  border-radius:13px;
+  background:#4b2632;
+}
+
+.manual-info { flex:1; }
+
+.manual-info strong { display:block; }
+
+.manual-info small {
+  color:var(--muted);
+  display:block;
+  margin-top:4px;
+}
+
+a.download {
+  display:inline-flex;
+  text-decoration:none;
+  background:#6ea8ff;
+  color:#071326;
+  font-weight:800;
+  font-size:12px;
+  padding:10px 14px;
+  border-radius:10px;
+  white-space:nowrap;
+}
+
+.toolbar {
+  display:flex;
+  gap:10px;
+  align-items:center;
+  flex-wrap:wrap;
+  margin:18px 0;
+}
+
+.search {
+  flex:1;
+  min-width:200px;
+  background:#0e1728;
+  border:1px solid var(--line);
+  border-radius:11px;
+  padding:12px 14px;
+  color:var(--text);
+  font:inherit;
+  outline:none;
+}
+
+.search:focus { border-color:var(--blue); }
+
+.count {
+  color:var(--muted);
+  font-size:12px;
+}
+
+.experiment-list {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px;
+}
+
+.exp {
+  border:1px solid var(--line);
+  background:#101a2b;
+  border-radius:13px;
+  padding:14px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  min-width:0;
+}
+
+.num {
+  width:36px;
+  height:36px;
+  border-radius:10px;
+  background:#1c3152;
+  color:#a9ccff;
+  display:grid;
+  place-items:center;
+  font-weight:800;
+  font-size:12px;
+  flex:none;
+}
+
+.exp-info {
+  min-width:0;
+  flex:1;
+}
+
+.exp-info strong {
+  font-size:12px;
+  line-height:1.45;
+  display:block;
+}
+
+.exp-info small {
+  font-size:10px;
+  color:var(--muted);
+  display:block;
+  margin-top:5px;
+}
+
+.exp a {
+  font-size:11px;
+  font-weight:700;
+  color:#9fc5ff;
+  text-decoration:none;
+  border:1px solid #38547c;
+  border-radius:9px;
+  padding:8px 9px;
+  white-space:nowrap;
+}
+
+.exp a:hover { background:#1b3152; }
+
+.empty {
+  display:none;
+  color:var(--muted);
+  padding:20px;
+  text-align:center;
+}
+
+footer {
+  text-align:center;
+  color:#687b9d;
+  font-size:11px;
+  margin-top:48px;
+}
+
+@media(max-width:650px) {
+  .wrap { padding-top:30px; }
+  .experiment-list { grid-template-columns:1fr; }
+  .manual { align-items:flex-start; flex-wrap:wrap; }
+  .manual-info { min-width:calc(100% - 70px); }
+  .manual a { margin-left:63px; }
+  .tag { display:none; }
+  .lab-copy strong { font-size:13px; }
+}
+</style>
+</head>
+
+<body>
+<main class="wrap">
+
+<header>
+  <div class="logo">🎓</div>
+  <div class="eyebrow">Laboratory resources</div>
+  <h1>LAB EXAM</h1>
+  <p class="sub">Your lab manuals and experiment downloads in one place.</p>
+</header>
+
+<!-- LAB MENU -->
 <div class="labs" id="labMenu">
-<button class="lab-btn" onclick="openLab('network')"><span class="lab-icon">🌐</span><span class="lab-copy"><strong>Network Fundamentals and Practical Applications Lab</strong><small>Complete manual and individual experiments</small></span><span class="tag">AVAILABLE</span><span class="arrow">›</span></button>
-<button class="lab-btn" onclick="openLab('linux')"><span class="lab-icon">🐧</span><span class="lab-copy"><strong>Linux Lab</strong><small>Complete manual and individual experiments</small></span><span class="tag">AVAILABLE</span><span class="arrow">›</span></button>
-<button class="lab-btn" onclick="openLab('vapt')"><span class="lab-icon">🛡️</span><span class="lab-copy"><strong>VAPT Lab</strong><small>Complete manual and individual experiments</small></span><span class="tag">AVAILABLE</span><span class="arrow">›</span></button>
+
+  <button class="lab-btn" onclick="openLab('network')">
+    <span class="lab-icon">🌐</span>
+    <span class="lab-copy">
+      <strong>Network Fundamentals and Practical Applications Lab</strong>
+      <small>Complete manual and individual experiments</small>
+    </span>
+    <span class="tag">AVAILABLE</span>
+    <span class="arrow">›</span>
+  </button>
+
+  <button class="lab-btn" onclick="openLab('linux')">
+    <span class="lab-icon">🐧</span>
+    <span class="lab-copy">
+      <strong>Linux Lab</strong>
+      <small>Laboratory manual and practicals</small>
+    </span>
+    <span class="tag">AVAILABLE</span>
+    <span class="arrow">›</span>
+  </button>
+
+  <button class="lab-btn" onclick="openLab('vapt')">
+    <span class="lab-icon">🛡️</span>
+    <span class="lab-copy">
+      <strong>VAPT Lab</strong>
+      <small>Vulnerability Assessment and Penetration Testing</small>
+    </span>
+    <span class="tag">AVAILABLE</span>
+    <span class="arrow">›</span>
+  </button>
+
 </div>
-<section class="section" id="labSection"><div class="section-head"><div><div class="eyebrow" id="labEyebrow">Laboratory</div><h2 id="labTitle"></h2></div><button class="back" onclick="backHome()">← All Labs</button></div>
-<div class="manual"><div class="pdf-icon">📕</div><div class="manual-info"><strong>Complete Lab Manual</strong><small id="manualDesc">PDF · All experiments</small></div><a class="download" id="manualLink" href="#" target="_blank" rel="noopener" download>Open / Download PDF ↗</a></div>
-<div class="toolbar"><input class="search" id="search" type="search" placeholder="Search experiment by number or title..." oninput="filterExperiments()"><span class="count" id="count"></span></div>
-<div class="experiment-list" id="experimentList"></div><div class="empty" id="empty">No matching experiments found.</div></section>
-<footer>LAB EXAM · Open educational resource interface</footer></main>
+
+<!-- NETWORK LAB -->
+<section class="section" id="networkSection">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">Network laboratory</div>
+      <h2>Network Fundamentals and Practical Applications Lab</h2>
+    </div>
+    <button class="back" onclick="backHome()">← All Labs</button>
+  </div>
+
+  <div class="manual">
+    <div class="pdf-icon">📕</div>
+    <div class="manual-info">
+      <strong>Complete Lab Manual</strong>
+      <small>81 pages · PDF · All experiments</small>
+    </div>
+    <a class="download" href="Lab-Manual.pdf" target="_blank" rel="noopener">Open / Download PDF ↗</a>
+  </div>
+
+  <div class="toolbar">
+    <input class="search" id="networkSearch" type="search"
+      placeholder="Search experiment by number or title..."
+      oninput="filterExperiments('network')">
+    <span class="count" id="networkCount"></span>
+  </div>
+
+  <div class="experiment-list" id="networkList"></div>
+  <div class="empty" id="networkEmpty">No matching experiments found.</div>
+</section>
+
+<!-- LINUX LAB -->
+<section class="section" id="linuxSection">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">Linux laboratory</div>
+      <h2>Linux Lab</h2>
+    </div>
+    <button class="back" onclick="backHome()">← All Labs</button>
+  </div>
+
+  <div class="manual">
+    <div class="pdf-icon">📕</div>
+    <div class="manual-info">
+      <strong>Complete Linux Lab Manual</strong>
+      <small>PDF · All experiments</small>
+    </div>
+    <a class="download" href="Linux-Lab-Manual.pdf" target="_blank" rel="noopener">Open / Download PDF ↗</a>
+  </div>
+
+  <div class="toolbar">
+    <input class="search" id="linuxSearch" type="search"
+      placeholder="Search Linux experiment..."
+      oninput="filterExperiments('linux')">
+    <span class="count" id="linuxCount"></span>
+  </div>
+
+  <div class="experiment-list" id="linuxList"></div>
+  <div class="empty" id="linuxEmpty">No matching experiments found.</div>
+</section>
+
+<!-- VAPT LAB -->
+<section class="section" id="vaptSection">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">VAPT laboratory</div>
+      <h2>Vulnerability Assessment and Penetration Testing Lab</h2>
+    </div>
+    <button class="back" onclick="backHome()">← All Labs</button>
+  </div>
+
+  <div class="manual">
+    <div class="pdf-icon">📕</div>
+    <div class="manual-info">
+      <strong>Complete VAPT Lab Manual</strong>
+      <small>PDF · All experiments</small>
+    </div>
+    <a class="download" href="VAPT-Lab-Manual.pdf" target="_blank" rel="noopener">Open / Download PDF ↗</a>
+  </div>
+
+  <div class="toolbar">
+    <input class="search" id="vaptSearch" type="search"
+      placeholder="Search VAPT experiment..."
+      oninput="filterExperiments('vapt')">
+    <span class="count" id="vaptCount"></span>
+  </div>
+
+  <div class="experiment-list" id="vaptList"></div>
+  <div class="empty" id="vaptEmpty">No matching experiments found.</div>
+</section>
+
+<footer>LAB EXAM · Open educational resource interface</footer>
+
+</main>
+
 <script>
-let allExperiments=[],activeLab='network';
-const labs={
- network:{title:'Network Fundamentals and Practical Applications Lab',manual:'Lab-Manual.pdf',json:'experiments.json',label:'Network laboratory'},
- linux:{title:'Linux Lab',manual:'Linux-Lab-Manual.pdf',json:'linux-experiments.json',label:'Linux laboratory'},
- vapt:{title:'Vulnerability Assessment and Penetration Testing Lab',manual:'VAPT-Lab-Manual.pdf',json:'vapt-experiments.json',label:'VAPT laboratory'}
+let experiments = [];
+
+const labData = {
+  linux: {
+    folder: "linux-experiments",
+    total: 17,
+    prefix: "Linux Experiment"
+  },
+  vapt: {
+    folder: "vapt-experiments",
+    total: 15,
+    prefix: "VAPT Experiment"
+  }
 };
-async function openLab(name){
- if(!labs[name])return; activeLab=name; const lab=labs[name];
- document.getElementById('labMenu').style.display='none';document.getElementById('labSection').classList.add('active');
- document.getElementById('labTitle').textContent=lab.title;document.getElementById('labEyebrow').textContent=lab.label;
- document.getElementById('manualLink').href=lab.manual;document.getElementById('manualDesc').textContent='PDF · Complete manual and all experiments';
- document.getElementById('search').value='';
- try{const r=await fetch(lab.json);if(!r.ok)throw new Error('missing');allExperiments=await r.json();renderExperiments(allExperiments);}
- catch(e){document.getElementById('experimentList').innerHTML='<p>Could not load the experiment list. Please refresh the page.</p>';document.getElementById('count').textContent='';}
- window.scrollTo({top:0,behavior:'smooth'});
+
+let linuxExperiments = [];
+let vaptExperiments = [];
+
+async function loadNetworkExperiments() {
+  try {
+    const response = await fetch("experiments.json");
+
+    if (!response.ok) {
+      throw new Error("Network experiment file not found");
+    }
+
+    experiments = await response.json();
+    renderExperiments("network", experiments);
+
+  } catch(error) {
+    document.getElementById("networkList").innerHTML =
+      "<p>Could not load Network experiments. Please check experiments.json.</p>";
+  }
 }
-function backHome(){document.getElementById('labSection').classList.remove('active');document.getElementById('labMenu').style.display='grid';window.scrollTo({top:0,behavior:'smooth'});}
-function showComingSoon(name){alert(name+' materials will be added soon.');}
-function renderExperiments(items){
- const list=document.getElementById('experimentList');
- list.innerHTML=items.map(e=>`<article class="exp"><div class="num">${escapeHtml(String(e.number||e.id))}</div><div class="exp-info"><strong>${escapeHtml(e.title)}</strong><small>PDF · ${e.page_count} page(s)</small></div><a href="${escapeHtml(e.file)}" target="_blank" rel="noopener">Open PDF ↗</a><a href="${escapeHtml(e.file)}" download>Download ↓</a></article>`).join('');
- document.getElementById('count').textContent=items.length+' experiments';document.getElementById('empty').style.display=items.length?'none':'block';
+
+function createLabExperiments(lab) {
+  const config = labData[lab];
+
+  return Array.from({length: config.total}, (_, index) => {
+    const number = index + 1;
+
+    return {
+      id: number,
+      title: config.prefix + " " + number,
+      file: config.folder + "/exp-" + number + ".pdf"
+    };
+  });
 }
-function filterExperiments(){const q=document.getElementById('search').value.toLowerCase();renderExperiments(allExperiments.filter(e=>(e.title+' '+e.id+' '+(e.number||'')).toLowerCase().includes(q)));}
-function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
-</script></body></html>
+
+function openLab(name) {
+  document.getElementById("labMenu").style.display = "none";
+
+  document.querySelectorAll(".section").forEach(section => {
+    section.classList.remove("active");
+  });
+
+  document.getElementById(name + "Section").classList.add("active");
+
+  if(name === "linux" && linuxExperiments.length === 0) {
+    linuxExperiments = createLabExperiments("linux");
+    renderExperiments("linux", linuxExperiments);
+  }
+
+  if(name === "vapt" && vaptExperiments.length === 0) {
+    vaptExperiments = createLabExperiments("vapt");
+    renderExperiments("vapt", vaptExperiments);
+  }
+
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+
+function backHome() {
+  document.querySelectorAll(".section").forEach(section => {
+    section.classList.remove("active");
+  });
+
+  document.getElementById("labMenu").style.display = "grid";
+
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+
+function renderExperiments(lab, items) {
+  const list = document.getElementById(lab + "List");
+
+  list.innerHTML = items.map(e => {
+    let number = e.id;
+
+    if(lab === "network") {
+      const match = e.title.match(/Experiment\s*No\.?\s*([0-9]+(?:\s*\.\s*[0-9]+)?)/i);
+      number = match ? match[1].replace(/\s+/g,"") : e.id;
+    }
+
+    return `
+      <article class="exp">
+        <div class="num">${escapeHtml(String(number))}</div>
+        <div class="exp-info">
+          <strong>${escapeHtml(e.title)}</strong>
+          <small>PDF${e.page_count ? " · " + e.page_count + " page(s)" : ""}</small>
+        </div>
+        <a href="${escapeHtml(e.file)}" target="_blank" rel="noopener">Open PDF ↗</a>
+      </article>
+    `;
+  }).join("");
+
+  document.getElementById(lab + "Count").textContent =
+    items.length + " experiments";
+
+  document.getElementById(lab + "Empty").style.display =
+    items.length ? "none" : "block";
+}
+
+function filterExperiments(lab) {
+  const query = document.getElementById(lab + "Search").value.toLowerCase();
+
+  let source;
+
+  if(lab === "network") {
+    source = experiments;
+  } else if(lab === "linux") {
+    source = linuxExperiments;
+  } else {
+    source = vaptExperiments;
+  }
+
+  const filtered = source.filter(e =>
+    (e.title + " " + e.id + " exp-" + e.id).toLowerCase().includes(query)
+  );
+
+  renderExperiments(lab, filtered);
+}
+
+function escapeHtml(value) {
+  return String(value).replace(/[&<>"']/g, c => ({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#39;"
+  })[c]);
+}
+
+loadNetworkExperiments();
+</script>
+
+</body>
+</html>
