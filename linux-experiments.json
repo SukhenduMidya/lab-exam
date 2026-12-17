@@ -1,0 +1,138 @@
+[
+  {
+    "id": 1,
+    "slug": "linux-exp-1",
+    "number": "1",
+    "title": "Experiment No. 1: Installation of Ubuntu using VirtualBox/VMware",
+    "file": "linux-experiments/exp-1.pdf",
+    "page_count": 6
+  },
+  {
+    "id": 2,
+    "slug": "linux-exp-2",
+    "number": "2",
+    "title": "Experiment No. 2: Explore Linux Desktop, Terminal and File System Hierarchy",
+    "file": "linux-experiments/exp-2.pdf",
+    "page_count": 7
+  },
+  {
+    "id": 3,
+    "slug": "linux-exp-3",
+    "number": "3",
+    "title": "Experiment No. 3: Practice Basic Linux Commands (pwd, ls, mkdir, cp, mv, rm, touch)",
+    "file": "linux-experiments/exp-3.pdf",
+    "page_count": 6
+  },
+  {
+    "id": 4,
+    "slug": "linux-exp-4",
+    "number": "4",
+    "title": "Experiment No. 4: Working with Nano, Vim, Vi and Gedit Editors",
+    "file": "linux-experiments/exp-4.pdf",
+    "page_count": 7
+  },
+  {
+    "id": 5,
+    "slug": "linux-exp-5",
+    "number": "5",
+    "title": "Experiment No. 5: Create, Modify and Delete Local User Accounts in Linux",
+    "file": "linux-experiments/exp-5.pdf",
+    "page_count": 7
+  },
+  {
+    "id": 6,
+    "slug": "linux-exp-6",
+    "number": "6",
+    "title": "Experiment No. 6: Create, Modify and Delete Groups and Manage Group Membership",
+    "file": "linux-experiments/exp-6.pdf",
+    "page_count": 6
+  },
+  {
+    "id": 7,
+    "slug": "linux-exp-7",
+    "number": "7",
+    "title": "Experiment No. 7: Configure Password Policies and Password Aging in Linux",
+    "file": "linux-experiments/exp-7.pdf",
+    "page_count": 6
+  },
+  {
+    "id": 8,
+    "slug": "linux-exp-8",
+    "number": "8",
+    "title": "Experiment No. 8: Bash Shell Scripting: Variables, User Input, Conditional Statements, Loops and Functions",
+    "file": "linux-experiments/exp-8.pdf",
+    "page_count": 12
+  },
+  {
+    "id": 9,
+    "slug": "linux-exp-9",
+    "number": "9",
+    "title": "Experiment No. 9: Configure Special Permissions: SUID, SGID, and Sticky Bit in Linux",
+    "file": "linux-experiments/exp-9.pdf",
+    "page_count": 7
+  },
+  {
+    "id": 10,
+    "slug": "linux-exp-10",
+    "number": "10",
+    "title": "Experiment No. 10: Configure Access Control Lists (ACLs) Using setfacl and getfacl",
+    "file": "linux-experiments/exp-10.pdf",
+    "page_count": 7
+  },
+  {
+    "id": 11,
+    "slug": "linux-exp-11",
+    "number": "11",
+    "title": "Experiment No. 11: Configure Default File Permissions Using umask and Analyze File Creation Permissions",
+    "file": "linux-experiments/exp-11.pdf",
+    "page_count": 8
+  },
+  {
+    "id": 12,
+    "slug": "linux-exp-12",
+    "number": "12",
+    "title": "Experiment No. 12: Create and Manage Hard Links and Symbolic Links in Linux",
+    "file": "linux-experiments/exp-12.pdf",
+    "page_count": 8
+  },
+  {
+    "id": 13,
+    "slug": "linux-exp-13",
+    "number": "13",
+    "title": "Experiment No. 13: Input/Output Redirection, Pipes, and Filters in Linux",
+    "file": "linux-experiments/exp-13.pdf",
+    "page_count": 8
+  },
+  {
+    "id": 14,
+    "slug": "linux-exp-14",
+    "number": "14",
+    "title": "Experiment No. 14: Text Processing with grep and Regular Expressions in Linux",
+    "file": "linux-experiments/exp-14.pdf",
+    "page_count": 8
+  },
+  {
+    "id": 16,
+    "slug": "linux-exp-16",
+    "number": "16",
+    "title": "Experiment No. 16: Linux Process Management and Job Control",
+    "file": "linux-experiments/exp-16.pdf",
+    "page_count": 8
+  },
+  {
+    "id": 17,
+    "slug": "linux-exp-17",
+    "number": "17",
+    "title": "Experiment No. 17: Report Analysis Using Linux Text Processing Commands",
+    "file": "linux-experiments/exp-17.pdf",
+    "page_count": 10
+  },
+  {
+    "id": 18,
+    "slug": "linux-exp-18",
+    "number": "18",
+    "title": "Experiment No. 18: Archive, Compress, and Backup Files using tar, gzip, bzip2, and xz",
+    "file": "linux-experiments/exp-18.pdf",
+    "page_count": 13
+  }
+]
